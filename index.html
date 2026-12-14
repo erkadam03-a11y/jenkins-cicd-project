@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My DevOps CI/CD Project</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111c33;
+            border-bottom: 1px solid #263653;
+        }
+
+        .logo {
+            color: #38bdf8;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        header span {
+            color: #a5b4fc;
+            font-size: 14px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px 70px;
+            background: linear-gradient(135deg, #172554, #0f172a);
+        }
+
+        .tag {
+            color: #38bdf8;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin: 20px 0;
+        }
+
+        h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            max-width: 650px;
+            margin: auto;
+            font-size: 17px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 13px 28px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 29px;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #17243b;
+            border: 1px solid #293b59;
+            padding: 28px 18px;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        .pipeline {
+            background: #111c33;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 7px 16px;
+            color: #86efac;
+            background: #14532d;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+            border-top: 1px solid #263653;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">DevOps<span>Lab</span></div>
+        <span>My CI/CD Project | 2026</span>
+    </header>
+
+    <section class="hero">
+        <div class="tag">LEARN • BUILD • AUTOMATE</div>
+
+        <h1>Welcome to My <span>DevOps Journey!</span></h1>
+
+        <p>
+            Exploring automation, containerization and cloud deployment
+            through a hands-on CI/CD project using Jenkins, Docker and AWS.
+        </p>
+
+        <a href="#technologies" class="button">Explore My Project</a>
+    </section>
+
+    <section class="section" id="technologies">
+        <h2>Technologies I'm Learning</h2>
+        <p class="subtitle">Tools powering my DevOps project</p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Git & GitHub</h3>
+                <p>Source code management and version control.</p>
+            </div>
+
+            <div class="card">
+                <h3>Jenkins</h3>
+                <p>Automating continuous integration and deployment.</p>
+            </div>
+
+            <div class="card">
+                <h3>Docker</h3>
+                <p>Building and running applications in containers.</p>
+            </div>
+
+            <div class="card">
+                <h3>AWS</h3>
+                <p>Deploying applications on cloud infrastructure.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section pipeline">
+        <h2>My CI/CD Pipeline</h2>
+        <p class="subtitle">
+            From source code to application deployment
+        </p>
+
+        <div class="cards">
+            <div class="card"><h3>01. Code</h3><p>Write application code.</p></div>
+            <div class="card"><h3>02. Build</h3><p>Jenkins builds the project.</p></div>
+            <div class="card"><h3>03. Package</h3><p>Docker creates an image.</p></div>
+            <div class="card"><h3>04. Deploy</h3><p>Deploy to an AWS server.</p></div>
+        </div>
+
+        <div class="status">● Project Website Running</div>
+    </section>
+
+    <footer>
+        Built with HTML, CSS and Docker | My DevOps Practice Project
+    </footer>
+
+</body>
+</html>
